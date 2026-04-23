@@ -1,0 +1,54 @@
+{
+  "page": {
+    "width": 1122,
+    "height": 794
+  },
+  "background_image": "assets/certificate-background.png",
+  "output_dir": "output",
+  "filename_pattern": "{participant_name}_{course_name}.pdf",
+  "fonts": {
+    "Helvetica": ""
+  },
+  "fields": {
+    "participant_name": {
+      "x": 561,
+      "y": 420,
+      "font_name": "Helvetica",
+      "font_size": 48,
+      "color": "#1D1D1D",
+      "align": "center",
+      "max_width": 820
+    },
+    "course_name": {
+      "x": 561,
+      "y": 350,
+      "font_name": "Helvetica",
+      "font_size": 28,
+      "color": "#333333",
+      "align": "center",
+      "max_width": 760
+    },
+    "date": {
+      "x": 210,
+      "y": 130,
+      "font_name": "Helvetica",
+      "font_size": 18,
+      "color": "#333333",
+      "align": "left"
+    },
+    "instructor_name": {
+      "x": 920,
+      "y": 130,
+      "font_name": "Helvetica",
+      "font_size": 18,
+      "color": "#333333",
+      "align": "center"
+    }
+  },
+  "signature": {
+    "x": 820,
+    "y": 145,
+    "width": 200,
+    "height": 60
+  }
+}
